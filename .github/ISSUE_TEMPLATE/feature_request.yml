@@ -1,0 +1,17 @@
+name: Feature Request (功能建议)
+description: 提出新功能、新 Executor 插件或交互优化建议
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: 你想解决什么使用场景或痛点？
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 期望的功能或交互方式
+    validations:
+      required: true

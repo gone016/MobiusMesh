@@ -1,0 +1,27 @@
+{
+  "name": "mobiusmesh-desktop",
+  "version": "0.1.0",
+  "private": true,
+  "description": "MobiusMesh Distributed AI Compute Mesh Desktop Client",
+  "main": "dist/main.js",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "tsc",
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "electron": "^35.0.2",
+    "typescript": "^5.8.2"
+  },
+  "build": {
+    "appId": "com.mobiusmesh.desktop",
+    "productName": "MobiusMesh",
+    "files": ["dist/**/*", "package.json"],
+    "extraResources": [
+      { "from": "../dist/mobiusd.exe", "to": "bin/mobiusd.exe" },
+      { "from": "../ui/dist", "to": "ui" }
+    ],
+    "win": { "target": ["portable"] }
+  }
+}

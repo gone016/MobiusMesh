@@ -1,0 +1,30 @@
+# Build & Release artifacts
+/dist/
+/release/
+/ui/dist/
+/desktop/dist/
+/node_modules/
+/*/node_modules/
+
+# Local agent / IDE metadata
+/.agents/
+/.vscode/
+/.idea/
+
+# Models, runtime & sensitive node state
+*.gguf
+*.part
+*.key
+*.pem
+*.log
+peers.json
+revoked.json
+panic.lock
+audit.jsonl
+config.json
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db

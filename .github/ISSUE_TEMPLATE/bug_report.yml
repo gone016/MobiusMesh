@@ -1,0 +1,47 @@
+name: Bug Report (问题反馈)
+description: 提交运行时报错、配对失败、推理异常或界面问题
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈！提交前请确认**不要粘贴**任何私钥、`identity.key`、Token 或不想公开的公网 IP。
+  - type: input
+    id: version
+    attributes:
+      label: MobiusMesh 版本
+      placeholder: 例如 v0.1.0
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: 操作系统
+      options:
+        - Windows 11 / 10 (x64)
+        - Ubuntu / Debian (x64)
+        - Linux (ARM64)
+        - macOS (Apple Silicon)
+    validations:
+      required: true
+  - type: input
+    id: gpu
+    attributes:
+      label: 显卡与驱动 / 后端
+      placeholder: 例如 RTX 4060 (CUDA/Vulkan) 或 纯 CPU
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      placeholder: |
+        1. 启动 ...
+        2. 点击 ...
+        3. 出现报错 ...
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: 错误信息或 `mobiusd doctor` 输出（已脱敏）
+      render: text
